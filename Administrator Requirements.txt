@@ -1,0 +1,74 @@
+3.1.1 Administrator Requirements
+	Requirement Details
+1.0	User home page - All features availability
+1.1	Registration
+1.1.1	Taking name
+1.1.2	Taking email address
+1.1.3	Taking user name
+1.1.4	Taking password
+1.1.5	Taking confirm password
+1.1.6	Taking phone number
+1.1.7	Submitting the form
+1.1.8	Resetting the form
+1.2	Login
+1.2.1	Taking user name
+1.2.2	Taking password
+1.2.3	Providing forgot password option
+1.2.3.1	Submitting e-mail address and getting user info through our e-mail id
+1.2.4	Submission of the login
+1.3	Dashboard
+1.3.1	Side menu
+1.3.1.1	Dashboard button [ref 1.3]
+1.3.1.2	View profile button
+1.3.1.2.1	Show name
+1.3.1.2.2	Show e-mail
+1.3.1.2.3	Show phone number
+1.3.1.2.4	Show profile picture
+1.3.1.2.5	Edit profile button
+1.3.1.2.5.1	Show existing name and taking name
+1.3.1.2.5.2	Show existing e-mail and taking e-mail
+1.3.1.2.5.3	Show existing phone number and taking phone number
+1.3.1.2.5.4	Submission of the updated info
+1.3.1.2.5.5	View profile [ref 1.3.1.2]
+1.3.1.2.6	Change profile picture button
+1.3.1.2.6.1	Taking profile picture
+1.3.1.2.6.2	Submission of the updated profile picture
+1.3.1.2.6.3	View profile [ref 1.3.1.2]
+1.3.1.3	Change password button
+1.3.1.3.1	Taking current password
+1.3.1.3.2	Taking new password
+1.3.1.3.3	Taking retype new password
+1.3.1.3.4	Submitting the form
+1.3.1.4	Manage Weather Data Sources
+1.3.1.4.1	Add new weather API source button
+1.3.1.4.1.1	Taking API provider name
+1.3.1.4.1.2	Taking API key
+1.3.1.4.1.3	Taking base URL endpoint
+1.3.1.4.1.4	Submitting the form
+1.3.1.4.2	Show all weather data sources table
+1.3.1.4.2.1	Show API provider name
+1.3.1.4.2.2	Show connection status
+1.3.1.4.2.3	Edit source button
+1.3.1.4.2.4	Delete source button
+1.3.1.5	Broadcast Emergency Alert
+1.3.1.5.1	Taking alert title
+1.3.1.5.2	Taking target location / region
+1.3.1.5.3	Taking severity level (Info / Warning / Critical)
+1.3.1.5.4	Taking alert description
+1.3.1.5.5	Submitting emergency alert
+1.3.1.6	System Logs & Analytics
+1.3.1.6.1	View API failure and cache error log table
+1.3.1.6.2	View user traffic analytics
+1.3.1.7	Handle Users
+1.3.1.7.1	Available user info table
+1.3.1.7.2	Delete user button
+1.3.1.8	Logout button
+1.3.1.8.1	Show login page
+1.3.2	Header
+1.3.2.1	System logo on top left
+1.3.2.2	Logged in as (user name) on top right
+1.3.2.3	Logout button on top right [ref 1.3.1.8]
+1.3.3	Footer
+1.3.3.1	Privacy policy button
+1.3.3.2	Disclaimer button
+1.3.3.3	About us button

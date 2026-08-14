@@ -1,0 +1,43 @@
+3.1.2 General User Requirements
+	Requirement Details
+1.0	User home page - All features availability
+1.1	Registration
+1.1.1	Taking name
+1.1.2	Taking email address
+1.1.3	Taking user name
+1.1.4	Taking password
+1.1.5	Taking confirm password
+1.1.6	Taking phone number
+1.1.7	Submitting the form
+1.1.8	Resetting the form
+1.2	Login [ref Administrator 1.2]
+1.3	Dashboard
+1.3.1	Side menu
+1.3.1.1	Dashboard button [ref 1.3]
+1.3.1.2	View profile button [ref Administrator 1.3.1.2]
+1.3.1.3	Edit profile button [ref Administrator 1.3.1.2.5]
+1.3.1.4	Change profile picture button [ref Administrator 1.3.1.2.6]
+1.3.1.5	Change password button [ref Administrator 1.3.1.3]
+1.3.1.6	Search Weather Location
+1.3.1.6.1	Taking city name / zip code / coordinates
+1.3.1.6.2	Submitting the form
+1.3.1.6.3	Display current weather data (temperature, humidity, wind speed, UV index)
+1.3.1.6.4	Display hourly forecast list
+1.3.1.6.5	Display 7-day forecast table
+1.3.1.6.6	Add to favorite locations button
+1.3.1.6.6.1	Show location added notification
+1.3.1.7	Saved Favorite Locations
+1.3.1.7.1	Show saved locations table
+1.3.1.7.2	View forecast button
+1.3.1.7.3	Delete location button
+1.3.1.7.3.1	Show updated locations table [ref 1.3.1.7.1]
+1.3.1.8	Severe Weather Alert Center
+1.3.1.8.1	Show active severe weather warnings list
+1.3.1.8.2	View alert detail message
+1.3.1.9	Historical Weather Comparison
+1.3.1.9.1	Taking date range and location
+1.3.1.9.2	Submitting the form
+1.3.1.9.3	Show historical weather comparison chart/table
+1.3.1.10	Logout button [ref Administrator 1.3.1.8]
+1.3.2	Header [ref Administrator 1.3.2]
+1.3.3	Footer [ref Administrator 1.3.3]
